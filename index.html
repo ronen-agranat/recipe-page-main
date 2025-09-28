@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Young+Serif&display=swap" rel="stylesheet">
+
+  <title>Frontend Mentor | Recipe page</title>
+
+  <style type="text/css">
+    * {
+      margin: 0;
+    }
+
+    :root {
+      --white: hsl(0, 0%, 100%);
+      --stone-100: hsl(30, 54%, 90%);
+      --stone-150: hsl(30, 18%, 87%);
+      --stone-600: hsl(30, 10%, 34%);
+      --stone-900: hsl(24, 5%, 18%);
+      --brown-800: hsl(14, 45%, 36%);
+      --rose-800: hsl(332, 51%, 32%);
+      --rose-50: hsl(330, 100%, 98%);
+      --font-size-paragraph: clamp(15px, 1.8vh, 17px);
+
+      --font-family-paragraph: 'Inter', sans-serif;
+      --font-family-heading: 'Young Serif', serif;
+
+      --font-weight-paragraph-normal: 400;
+      --font-weight-paragraph-extra-bold: 700;
+      --font-weight-header: 400;
+
+      --spacing-150: calc(var(--spacing-75) * 2);
+      --spacing-75: 30px;
+      --spacing-50: calc(var(--spacing-75) * 0.66);
+      --spacing-25: calc(var(--spacing-75) / 3);
+
+      --list-item-spacing: 1rem;
+
+      --body-line-height: 1.8;
+
+      --border-bottom: 1px solid var(--stone-150);
+    }
+
+    body {
+      font-family: var(--font-family-paragraph);
+      font-size: var(--font-size-paragraph);
+      font-weight: var(--font-weight-paragraph-normal);
+      background-color: var(--white);
+      color: var(--stone-600);
+      line-height: var(--body-line-height);
+    }
+
+    img {
+      object-fit: cover;
+      display: block;
+      width: 100%;
+    }
+
+    article {
+      padding: var(--spacing-75);
+    }
+
+    section {
+      padding-top: var(--spacing-75);
+      padding-bottom: var(--spacing-75);
+      border-bottom: var(--border-bottom);
+    }
+
+    section:first-of-type {
+      padding-top: 0;
+    }
+
+    section:last-of-type {
+      border-bottom: 0;
+    }
+
+    h1 {
+      font-family: var(--font-family-heading);
+      font-size: 2.2rem;
+      font-weight: var(--font-weight-header);
+      margin-bottom: var(--spacing-75);
+      color: var(--stone-900);
+      line-height: 0.9;
+    }
+
+    h2 {
+      font-family: var(--font-family-heading);
+      color: var(--brown-800);
+      margin-bottom: var(--spacing-25);
+      font-weight: 400;
+      font-size: 1.7rem;
+    }
+
+    .preparation {
+      background-color: var(--rose-50);
+      padding: var(--spacing-50);
+      margin-top: var(--spacing-75);
+      border-radius: 10px;
+    }
+
+    .preparation h2 {
+      color: var(--rose-800);
+      font-family: var(--font-family-paragraph);
+      margin-bottom: var(--spacing-50);
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    ul, ol {
+      padding-inline-start: var(--spacing-75);
+    }
+
+    li {
+      padding-inline-start: var(--spacing-25);
+      margin-bottom: var(--spacing-25);
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .preparation li::marker {
+      color: var(--rose-800);
+    }
+
+    strong {
+      font-weight: var(--font-weight-paragraph-extra-bold);
+    }
+
+    li::marker {
+      color: var(--brown-800);
+      font-weight: var(--font-weight-paragraph-extra-bold);
+    }
+
+    div {
+       margin-bottom: var(--spacing-75);
+    }
+
+    table {
+      width: 100%;
+      table-layout: auto;
+    }
+
+    td {
+      border-bottom: var(--border-bottom);
+      padding: var(--spacing-25);
+      padding-left: var(--spacing-50);
+    }
+
+    td:last-child {
+      color: var(--brown-800);
+      font-weight: 800;
+    }
+
+  </style>
+
+</head>
+<body>
+  <main>
+    <img src="assets/images/image-omelette.jpeg" alt="Omelette" />
+
+      <article>
+      <h1>
+        Simple Omelette Recipe
+      </h1>
+
+      <section>
+
+      <p>
+        An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked 
+        to perfection, optionally filled with your choice of cheese, vegetables, or meats.
+      </p>
+
+      <div class="preparation">
+        <h2>
+          Preparation time
+        </h2>
+        <ul>
+          <li>
+            <strong>
+              Total:
+            </strong>
+            Approximately 10 minutes
+          </li>
+          <li>
+            <strong>
+              Preparation:
+            </strong>
+            5 minutes
+          </li>
+          <li>
+            <strong>
+              Cooking:
+            </strong>
+            5 minutes
+          </li>
+        </ul>
+      </div>
+
+
+        <h2>
+          Ingredients
+        </h2>
+
+        <ul>
+          <li>
+            2-3 large eggs
+          </li>
+          <li>
+            Salt, to taste
+          </li>
+          <li>
+            Pepper, to taste
+          </li>
+          <li>
+            1 tablespoon of butter or oil
+          </li>
+          <li>
+            Optional fillings: cheese, diced vegetables, cooked meats, herbs
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>
+          Instructions
+        </h2>
+        <ol>
+          <li>
+            <strong>
+              Beat the eggs:
+            </strong>
+            In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. 
+            You can add a tablespoon of water or milk for a fluffier texture.
+          </li>
+          <li>
+            <strong>
+              Heat the pan: 
+            </strong>
+            Place a non-stick frying pan over medium heat and add butter or oil.
+          </li>
+          <li>
+            <strong>
+              Cook the omelette: 
+            </strong>
+            Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure 
+      the eggs evenly coat the surface.
+          </li>
+          <li>
+            <strong>
+              Add fillings (optional):
+            </strong>
+            When the eggs begin to set at the edges but are still slightly runny in the 
+      middle, sprinkle your chosen fillings over one half of the omelette.
+          </li>
+          <li>
+            <strong>
+              Fold and serve: 
+            </strong>
+            As the omelette continues to cook, carefully lift one edge and fold it over the 
+            fillings. Let it cook for another minute, then slide it onto a plate.
+          </li>
+          <li>
+            <strong>
+              Enjoy:
+            </strong>
+            Serve hot, with additional salt and pepper if needed.
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        
+        <h2>
+          Nutrition
+        </h2>
+
+        <p>
+          The table below shows nutritional values per serving without the additional fillings.
+        </p>
+
+        <table>
+          <thead>
+            <th></th>
+            <th></th>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                Calories
+              </td>
+              <td>
+                277kcal
+              </td>
+            </tr>
+            <tr>
+              <td>
+                Carbs
+              </td>
+              <td>
+                0g
+              </td>
+            </tr>
+            <tr>
+              <td>
+                Protein
+              </td>
+              <td>
+                20g
+              </td>
+            </tr>
+            <tr>
+              <td>
+                Fat
+              </td>
+              <td>
+                22g
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
